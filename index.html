@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Lukas Tien — UC Berkeley student studying Statistics, Data Science, and Economics." />
+  <meta name="description" content="Lukas Tien — UC Berkeley student studying Statistics and Economics. Projects in data science, analytics, machine learning, and software." />
   <title>Lukas Tien</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
@@ -12,343 +12,445 @@
   <meta property="og:url" content="https://lukastien.github.io/" />
   <meta property="og:image" content="https://lukastien.github.io/assets/nintendo/executive-overview.jpg" />
 
-  <!-- Typography: Syne for display, Instrument Serif for accent, Outfit for body -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#about">Skip to content</a>
-  <!-- Navigation -->
-  <header class="site-header">
-    <a href="#top" class="logo">LUKAS TIEN</a>
-    <nav class="nav" aria-label="Primary">
-      <a href="#about">ABOUT ME</a>
-      <a href="#projects">PROJECTS</a>
-      <a href="#experience">WORK EXPERIENCE</a>
-      <a href="#contact">CONTACT</a>
-    </nav>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-      <span></span>
-      <span></span>
-    </button>
-  </header>
 
-  <nav class="mobile-nav" aria-label="Mobile" hidden>
-    <a href="#about">ABOUT ME</a>
-    <a href="#projects">PROJECTS</a>
-    <a href="#experience">WORK EXPERIENCE</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
+  <div class="layout">
+    <!-- Left identity column -->
+    <aside class="sidebar" id="top">
+      <div class="sidebar-inner">
+        <header class="identity">
+          <h1 class="identity-name">Lukas Tien</h1>
+          <p class="identity-role">UC Berkeley · Statistics &amp; Economics</p>
+          <p class="identity-focus">Data science, analytics, and building useful tools</p>
+          <p class="identity-intro">
+            I work at the intersection of data, technology, and creativity —
+            using analysis to understand problems, then turning that into something useful.
+          </p>
+        </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero" aria-label="Introduction">
-      <h1 class="hero-name">LUKAS TIEN</h1>
-      <p class="hero-role">UC BERKELEY</p>
-      <p class="hero-fields">STATISTICS · ECONOMICS</p>
-    </section>
+        <nav class="sidebar-nav" aria-label="Primary">
+          <a href="#about" data-nav="about">About</a>
+          <a href="#projects" data-nav="projects">Projects</a>
+          <a href="#experience" data-nav="experience">Experience</a>
+        </nav>
 
-    <!-- About Me -->
-    <section id="about" class="intro" aria-labelledby="about-title">
-      <h2 id="about-title" class="section-title">About Me</h2>
-      <p class="about-lead">
-        I like working where data, technology, and creativity meet.
-      </p>
-      <div class="about-content">
-        <p>
-          I'm a UC Berkeley student pursuing a B.A. in Statistics and Economics
-          (expected May 2028), with coursework in data science, probability, time series,
-          and computing. A lot of what I enjoy sits at the intersection of analytics,
-          sports, and building things — using data to understand problems, then turning
-          that into something useful.
-        </p>
-        <p>
-          Outside of class, I'm a Design Officer for the Taiwanese American Student
-          Association and a Social Officer for Berkeley Ultimate Frisbee. I also care
-          about basketball, music, creative projects, and making things that feel intentional.
-        </p>
+        <ul class="socials" aria-label="Contact links">
+          <li>
+            <a href="https://github.com/lukastien" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+              <span>GitHub<span class="sr-only"> (opens in a new tab)</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/lukas-tien" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0Z"/></svg>
+              <span>LinkedIn<span class="sr-only"> (opens in a new tab)</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:lukastien@berkeley.edu">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.24-8 5-8-5V6l8 5 8-5v2.24Z"/></svg>
+              <span>Email</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/Lukas_Tien_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm1 15H9v-2h6v2Zm0-4H9v-2h6v2Zm-2-4V3.5L18.5 9H13Z"/></svg>
+              <span>Resume<span class="sr-only"> (PDF, opens in a new tab)</span></span>
+            </a>
+          </li>
+        </ul>
       </div>
-    </section>
+    </aside>
 
-    <!-- Projects -->
-    <section id="projects" class="section projects" aria-labelledby="projects-title">
-      <h2 id="projects-title" class="section-title">Projects</h2>
-
-      <div class="timeline">
-        <!-- To add a project: copy an article.timeline-item and point its title link to the case-study page. -->
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">01 · Oct 2026</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/nintendo-intelligence-hub/">Nintendo Intelligence Hub <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              An end-to-end BI platform analysing official Nintendo hardware, software, and
-              financial performance — automated Python ETL into PostgreSQL, five dbt data
-              marts, a six-page Streamlit dashboard, monitoring, and backtested forecasting.
+    <!-- Right content column -->
+    <div class="content">
+      <main>
+        <section id="about" class="panel" aria-labelledby="about-title">
+          <h2 id="about-title" class="panel-title">About</h2>
+          <div class="about-copy">
+            <p>
+              I'm a UC Berkeley student pursuing a B.A. in Statistics and Economics
+              (expected May 2028), with coursework in data science, probability, time series,
+              and computing. I like using data to understand interesting problems — from
+              business intelligence and risk modeling to sports and markets — then building
+              the tools that make those answers usable.
             </p>
-            <p class="timeline-tech">Python · SQL · PostgreSQL · dbt · Streamlit · Plotly · scikit-learn · statsmodels · Docker</p>
-          </div>
-        </article>
-
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">02 · Jul 2026</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/employee-attrition/">Employee Attrition &amp; Retention Analysis <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              Built a SQL schema on 1,470+ employee records to quantify attrition by tenure,
-              overtime, and salary band. Trained logistic regression and XGBoost models to
-              predict attrition risk, and built an Excel cost-of-turnover model projecting
-              $455,000 in savings.
+            <p>
+              Outside of class, I'm a Design Officer for the Taiwanese American Student
+              Association and a Social Officer for Berkeley Ultimate Frisbee. I also care
+              about basketball, music, creative projects, and making things that feel intentional.
             </p>
-            <p class="timeline-tech">Python · SQL · Excel · Tableau</p>
           </div>
-        </article>
+        </section>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
+        <section id="projects" class="panel" aria-labelledby="projects-title">
+          <div class="panel-head">
+            <h2 id="projects-title" class="panel-title">Projects</h2>
+            <div class="filters" role="toolbar" aria-label="Filter projects">
+              <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter" data-filter="data-science" aria-pressed="false">Data Science</button>
+              <button type="button" class="filter" data-filter="machine-learning" aria-pressed="false">Machine Learning</button>
+              <button type="button" class="filter" data-filter="analytics" aria-pressed="false">Analytics</button>
+              <button type="button" class="filter" data-filter="software" aria-pressed="false">Software</button>
+            </div>
           </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">03 · Jun 2026</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/record-label-analytics/">Record Label Event &amp; Marketing Analytics <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              Built a SQL database of 100+ events tracking spend KPIs by genre to guide
-              booking strategy. Analyzed marketing ROI across attendees and delivered a
-              Tableau dashboard projecting a 15% revenue lift from shifting outreach toward
-              top-performing genres.
-            </p>
-            <p class="timeline-tech">Python · SQL · Excel · Tableau</p>
-          </div>
-        </article>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">04 · May 2026</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/portfolio-risk/">Portfolio Risk &amp; Robo-Advisor Allocation Engine <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              Built a Modern Portfolio Theory optimizer on historical price data across 25+
-              securities to simulate robo-advisor allocation by risk profile. Calculated
-              VaR and Sharpe ratios, modeled rebalancing rules, and compared performance
-              against a 60/40 benchmark in Tableau.
-            </p>
-            <p class="timeline-tech">Python · SQL · Tableau</p>
-          </div>
-        </article>
+          <div class="project-list">
+            <!-- To add a project: copy an article.project-card and update its data-categories. -->
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">05 · Apr 2026</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/bnpl-risk/">BNPL Payment Default &amp; Collections Risk <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              Engineered features from 200K+ credit records to flag high-risk borrowers
-              before default. Applied survival analysis to model time-to-default, and built
-              a collections cost-benefit model comparing early-intervention cost against
-              write-off cost by risk tier.
-            </p>
-            <p class="timeline-tech">Python · SQL · Excel</p>
-          </div>
-        </article>
+            <article class="project-card is-featured" data-categories="data-science analytics software">
+              <div class="project-media">
+                <img src="assets/nintendo/executive-overview.jpg" alt="Nintendo Intelligence Hub executive overview dashboard" width="1024" height="647" />
+              </div>
+              <div class="project-top">
+                <p class="project-meta">Oct 2026 · Featured</p>
+                <h3 class="project-name">
+                  <a href="projects/nintendo-intelligence-hub/">Nintendo Intelligence Hub</a>
+                </h3>
+                <p class="project-desc">
+                  An end-to-end BI platform analysing official Nintendo hardware, software, and
+                  financial performance — automated Python ETL into PostgreSQL, five dbt data
+                  marts, a six-page Streamlit dashboard, monitoring, and backtested forecasting.
+                </p>
+                <p class="project-tech">Python · SQL · PostgreSQL · dbt · Streamlit · Plotly · scikit-learn · statsmodels · Docker</p>
+              </div>
+              <div class="project-details" id="details-nintendo" hidden>
+                <ul>
+                  <li>2,323 official records ingested (2,179 unit-sales + 144 financial)</li>
+                  <li>5 analytical dbt marts, 6 dashboard pages, 9 forecasting models, 980 leakage-free backtesting folds</li>
+                  <li>100+ Python tests passing and 72 dbt results with 0 failures</li>
+                  <li>Checksum-based loads make pipeline reruns idempotent (0 records changed on rerun)</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-nintendo">Details</button>
+                <a class="text-link" href="projects/nintendo-intelligence-hub/">Case study</a>
+                <a class="text-link" href="https://github.com/lukastien/nintendo-intelligence-hub" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </article>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">06</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/nba-player-fit/">NBA Player-Team Fit Analysis <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              A data-driven project exploring how well an NBA player fits a team's
-              style of play — looking at pace, transition offense, shooting,
-              play style, defense, and team needs.
-            </p>
-            <p class="timeline-tech">Python · SQL · Data Analysis · Sports Analytics</p>
-          </div>
-        </article>
+            <article class="project-card" data-categories="machine-learning data-science">
+              <div class="project-top">
+                <p class="project-meta">Jul 2026</p>
+                <h3 class="project-name">
+                  <a href="projects/employee-attrition/">Employee Attrition &amp; Retention Analysis</a>
+                </h3>
+                <p class="project-desc">
+                  Built a SQL schema on 1,470+ employee records to quantify attrition by tenure,
+                  overtime, and salary band. Trained logistic regression and XGBoost models to
+                  predict attrition risk, and built an Excel cost-of-turnover model projecting
+                  $455,000 in savings.
+                </p>
+                <p class="project-tech">Python · SQL · Excel · Tableau</p>
+              </div>
+              <div class="project-details" id="details-attrition" hidden>
+                <ul>
+                  <li>Overall attrition 16.1% (237 of 1,470 employees); overtime employees left at 30.5% versus 10.4% without overtime</li>
+                  <li>Logistic regression held-out ROC-AUC 0.81; XGBoost held-out ROC-AUC 0.75</li>
+                  <li>31 current employees flagged at P(attrition) ≥ 45%</li>
+                  <li>~$455K is a modelled projection from the cost-of-turnover model, not realised savings</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-attrition">Details</button>
+                <a class="text-link" href="projects/employee-attrition/">Case study</a>
+                <a class="text-link" href="https://github.com/lukastien/employee-attrition-analysis" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </article>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">07</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/markov-market-modeling/">Markov Chain Market Modeling <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              A project exploring financial market states and transition
-              probabilities using Markov chains and probability concepts.
-            </p>
-            <p class="timeline-tech">Python · Statistics · Probability · Markov Chains</p>
-          </div>
-        </article>
+            <article class="project-card" data-categories="analytics">
+              <div class="project-top">
+                <p class="project-meta">Jun 2026</p>
+                <h3 class="project-name">
+                  <a href="projects/record-label-analytics/">Record Label Event &amp; Marketing Analytics</a>
+                </h3>
+                <p class="project-desc">
+                  Built a SQL database of 100+ events tracking spend KPIs by genre to guide
+                  booking strategy. Analyzed marketing ROI across attendees and delivered a
+                  Tableau dashboard projecting a 15% revenue lift from shifting outreach toward
+                  top-performing genres.
+                </p>
+                <p class="project-tech">Python · SQL · Excel · Tableau</p>
+              </div>
+              <div class="project-details" id="details-record" hidden>
+                <ul>
+                  <li>SQLite database of 100 DJ and concert events (Jan 2024 – Dec 2025) with derived profit, fill-rate, and marketing-spend metrics</li>
+                  <li>Analysed with CTEs and window functions to rank events, venues, and genres</li>
+                  <li>The 100-event dataset is fictional and generated to demonstrate business-focused SQL analysis</li>
+                  <li>The ~15% revenue lift is a modelled projection, not a measured result</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-record">Details</button>
+                <a class="text-link" href="projects/record-label-analytics/">Case study</a>
+                <a class="text-link" href="https://github.com/lukastien/dj-event-analytics" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </article>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">08</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/mobility-loan-closet/">Mobility Loan Closet <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              An inventory and equipment loan management application designed
-              to manage equipment, borrowers, and loans.
-            </p>
-            <p class="timeline-tech">AppSheet · Google Sheets · Google Apps Script · Automation · API Integration</p>
-          </div>
-        </article>
+            <article class="project-card" data-categories="data-science analytics">
+              <div class="project-top">
+                <p class="project-meta">May 2026</p>
+                <h3 class="project-name">
+                  <a href="projects/portfolio-risk/">Portfolio Risk &amp; Robo-Advisor Allocation Engine</a>
+                </h3>
+                <p class="project-desc">
+                  Built a Modern Portfolio Theory optimizer on historical price data across 25+
+                  securities to simulate robo-advisor allocation by risk profile. Calculated
+                  VaR and Sharpe ratios, modeled rebalancing rules, and compared performance
+                  against a 60/40 benchmark in Tableau.
+                </p>
+                <p class="project-tech">Python · SQL · Tableau</p>
+              </div>
+              <div class="project-details" id="details-portfolio" hidden>
+                <ul>
+                  <li>PyPortfolioOpt efficient-frontier tiers over 30 securities, 2013–2018 daily prices</li>
+                  <li>Moderate tier realised Sharpe 1.881 versus 1.155 for a disclosed 60/40 equity proxy</li>
+                  <li>5% allocation-drift rebalancing rule; Conservative 1 / Moderate 5 / Aggressive 6 in-sample triggers</li>
+                  <li>Results are in-sample backtests, not live performance or investment advice</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-portfolio">Details</button>
+                <a class="text-link" href="projects/portfolio-risk/">Case study</a>
+                <a class="text-link" href="https://github.com/lukastien/robo-advisor-portfolio-optimizer" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </article>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <span class="timeline-meta">09</span>
-            <h3 class="timeline-heading"><a class="timeline-title-link" href="projects/arbfinder/">ArbFinder <span class="timeline-arrow" aria-hidden="true">→</span></a></h3>
-            <p class="timeline-desc">
-              A sports analytics project exploring betting markets, APIs,
-              and arbitrage opportunities.
-            </p>
-            <p class="timeline-tech">Python · APIs · Data Analysis</p>
-          </div>
-        </article>
-      </div>
-    </section>
+            <article class="project-card" data-categories="machine-learning data-science">
+              <div class="project-top">
+                <p class="project-meta">Apr 2026</p>
+                <h3 class="project-name">
+                  <a href="projects/bnpl-risk/">BNPL Payment Default &amp; Collections Risk</a>
+                </h3>
+                <p class="project-desc">
+                  Engineered features from 200K+ credit records to flag high-risk borrowers
+                  before default. Applied survival analysis to model time-to-default, and built
+                  a collections cost-benefit model comparing early-intervention cost against
+                  write-off cost by risk tier.
+                </p>
+                <p class="project-tech">Python · SQL · Excel</p>
+              </div>
+              <div class="project-details" id="details-bnpl" hidden>
+                <ul>
+                  <li>251,503 borrowers scored; classifiers trained only on 150,000 labelled rows</li>
+                  <li>XGBoost holdout ROC-AUC 0.869; logistic regression holdout ROC-AUC 0.861</li>
+                  <li>High-risk tier flagged 10% of borrowers (25,151); prior delinquency is the top XGBoost feature</li>
+                  <li>Dataset is the public Give Me Some Credit data, reframed with a BNPL lens — not live BNPL transactions</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-bnpl">Details</button>
+                <a class="text-link" href="projects/bnpl-risk/">Case study</a>
+                <a class="text-link" href="https://github.com/lukastien/bnpl-default-risk-analysis" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </article>
 
-    <!-- Work Experience -->
-    <section id="experience" class="section experience" aria-labelledby="experience-title">
-      <h2 id="experience-title" class="section-title">Work Experience</h2>
+            <article class="project-card" data-categories="data-science analytics">
+              <div class="project-top">
+                <p class="project-meta">Project 06</p>
+                <h3 class="project-name">
+                  <a href="projects/nba-player-fit/">NBA Player-Team Fit Analysis</a>
+                </h3>
+                <p class="project-desc">
+                  A data-driven project exploring how well an NBA player fits a team's
+                  style of play — looking at pace, transition offense, shooting,
+                  play style, defense, and team needs.
+                </p>
+                <p class="project-tech">Python · SQL · Data Analysis · Sports Analytics</p>
+              </div>
+              <div class="project-details" id="details-nba" hidden>
+                <ul>
+                  <li>Compares player and team profiles across pace, transition frequency, shooting distribution, play style, and defense</li>
+                  <li>Frames results as compatibility arguments rather than a single unexplained fit score</li>
+                  <li>No public repository was available when the case study was written, so no unverified metrics are reported</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-nba">Details</button>
+                <a class="text-link" href="projects/nba-player-fit/">Case study</a>
+              </div>
+            </article>
 
-      <div class="timeline timeline--experience">
-        <!-- To add experience: copy an article.timeline-item below and fill in the fields. -->
+            <article class="project-card" data-categories="data-science">
+              <div class="project-top">
+                <p class="project-meta">Project 07</p>
+                <h3 class="project-name">
+                  <a href="projects/markov-market-modeling/">Markov Chain Market Modeling</a>
+                </h3>
+                <p class="project-desc">
+                  A project exploring financial market states and transition
+                  probabilities using Markov chains and probability concepts.
+                </p>
+                <p class="project-tech">Python · Statistics · Probability · Markov Chains</p>
+              </div>
+              <div class="project-details" id="details-markov" hidden>
+                <ul>
+                  <li>Discrete-time Markov chain over daily SPY price regimes from 2015</li>
+                  <li>States classified as Up / Down / Flat at a ±0.5% daily-return threshold</li>
+                  <li>MLE transition matrix, stationary distribution via eigenvectors, and simulated 100-day state paths</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-markov">Details</button>
+                <a class="text-link" href="projects/markov-market-modeling/">Case study</a>
+                <a class="text-link" href="https://github.com/lukastien/markov-chain-demonstration" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </article>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <h3 class="timeline-heading">Data Analyst</h3>
-            <p class="experience-org">Moowa</p>
-            <p class="experience-details">
-              <span>Jun 2026 – Present</span>
-              <span class="experience-sep">·</span>
-              <span>Remote</span>
-            </p>
-            <ul class="experience-bullets">
-              <li>
-                Collected and unified data from Squarespace, Instagram, and general market
-                sources into a single dataset, cleaning and standardizing records across
-                formats to support customer segmentation and market research
-              </li>
-              <li>
-                Analyzed customer segments and estimated niche market share in SQL and
-                Python, evaluating whether to concentrate further within the current niche
-                or expand into adjacent market segments based on growth potential
-              </li>
-              <li>
-                Evaluated existing outreach and marketing channel performance across
-                platforms, then developed a marketing strategy recommendation informed by
-                the segmentation and market share findings to guide budget allocation
-              </li>
-            </ul>
-          </div>
-        </article>
+            <article class="project-card" data-categories="software">
+              <div class="project-top">
+                <p class="project-meta">Project 08</p>
+                <h3 class="project-name">
+                  <a href="projects/mobility-loan-closet/">Mobility Loan Closet</a>
+                </h3>
+                <p class="project-desc">
+                  An inventory and equipment loan management application designed
+                  to manage equipment, borrowers, and loans.
+                </p>
+                <p class="project-tech">AppSheet · Google Sheets · Google Apps Script · Automation · API Integration</p>
+              </div>
+              <div class="project-details" id="details-closet" hidden>
+                <ul>
+                  <li>AppSheet checkout/return app over a 3-table Google Sheets database: Equipment, Borrowers, and Loans</li>
+                  <li>Automation emails borrowers on checkout and return</li>
+                  <li>Google Apps Script JSON POST syncs loan events to an external API endpoint</li>
+                  <li>The published API endpoint is a mock used to demonstrate the integration pattern</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-closet">Details</button>
+                <a class="text-link" href="projects/mobility-loan-closet/">Case study</a>
+                <a class="text-link" href="https://github.com/lukastien/loan-closet-tracker" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </article>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
+            <article class="project-card" data-categories="software analytics">
+              <div class="project-top">
+                <p class="project-meta">Project 09</p>
+                <h3 class="project-name">
+                  <a href="projects/arbfinder/">ArbFinder</a>
+                </h3>
+                <p class="project-desc">
+                  A sports analytics project exploring betting markets, APIs,
+                  and arbitrage opportunities.
+                </p>
+                <p class="project-tech">Python · APIs · Data Analysis</p>
+              </div>
+              <div class="project-details" id="details-arb" hidden>
+                <ul>
+                  <li>Frontend TypeScript app: custom markets, validated American-odds grid, and automatic arbitrage detection</li>
+                  <li>Detects arbitrage when the sum of implied probabilities is below 1, then allocates stakes for equal payout</li>
+                  <li>Ranks sportsbook combinations and persists markets in local storage — no backend and no live odds feed</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="details-arb">Details</button>
+                <a class="text-link" href="projects/arbfinder/">Case study</a>
+                <a class="text-link" href="https://github.com/lukastien/arbfinder" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </article>
           </div>
-          <div class="timeline-content">
-            <h3 class="timeline-heading">Founder &amp; Barber</h3>
-            <p class="experience-org">Lukiekutz</p>
-            <p class="experience-details">
-              <span>Aug 2023 – Present</span>
-              <span class="experience-sep">·</span>
-              <span>Santa Clara, CA</span>
-            </p>
-            <ul class="experience-bullets">
-              <li>
-                Built and operated a service business, serving 100+ customers and growing
-                repeat and referral-driven demand
-              </li>
-              <li>
-                Developed short-form content generating 30K+ views, using audience
-                engagement metrics to refine future content
-              </li>
-              <li>
-                Managed the end-to-end customer experience, including marketing, outreach,
-                acquisition, scheduling, and retention
-              </li>
-            </ul>
-          </div>
-        </article>
+          <p class="filter-empty" hidden>No projects in this category.</p>
+        </section>
 
-        <article class="timeline-item">
-          <div class="timeline-marker" aria-hidden="true">
-            <span class="timeline-dot"></span>
-          </div>
-          <div class="timeline-content">
-            <h3 class="timeline-heading">Crew Member</h3>
-            <p class="experience-org">Chicken Meets Rice</p>
-            <p class="experience-details">
-              <span>Jul 2023 – Aug 2024</span>
-              <span class="experience-sep">·</span>
-              <span>Santa Clara, CA</span>
-            </p>
-            <ul class="experience-bullets">
-              <li>
-                Prepared 200+ consistent, high-quality dishes per shift, maintaining
-                quality standards during peak hours
-              </li>
-              <li>
-                Improved service speed during peak hours by streamlining order preparation
-                and communication with kitchen staff
-              </li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
+        <section id="experience" class="panel" aria-labelledby="experience-title">
+          <h2 id="experience-title" class="panel-title">Experience</h2>
 
-    <!-- Contact -->
-    <section id="contact" class="section contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" class="section-title">Contact</h2>
-      <p class="contact-invite">Let's build something interesting.</p>
-      <ul class="contact-links">
-        <li>
-          <a href="https://github.com/lukastien" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </li>
-        <li>
-          <a href="https://www.linkedin.com/in/lukas-tien" target="_blank" rel="noopener noreferrer">
-            LinkedIn
-          </a>
-        </li>
-        <li>
-          <a href="mailto:lukastien@berkeley.edu">
-            Email
-          </a>
-        </li>
-      </ul>
-    </section>
-  </main>
+          <div class="experience-list">
+            <!-- To add experience: copy an article.experience-item below. -->
 
-  <footer class="site-footer">
-    <p>© 2026 LUKAS TIEN</p>
-    <p class="footer-note">Built with curiosity.</p>
-  </footer>
+            <article class="experience-item">
+              <div class="experience-when">
+                <p>Jun 2026 – Present</p>
+                <p>Remote</p>
+              </div>
+              <div class="experience-body">
+                <h3>Data Analyst</h3>
+                <p class="experience-org">Moowa</p>
+                <ul class="experience-bullets">
+                  <li>
+                    Collected and unified data from Squarespace, Instagram, and general market
+                    sources into a single dataset, cleaning and standardizing records across
+                    formats to support customer segmentation and market research
+                  </li>
+                  <li>
+                    Analyzed customer segments and estimated niche market share in SQL and
+                    Python, evaluating whether to concentrate further within the current niche
+                    or expand into adjacent market segments based on growth potential
+                  </li>
+                  <li class="experience-more" hidden>
+                    Evaluated existing outreach and marketing channel performance across
+                    platforms, then developed a marketing strategy recommendation informed by
+                    the segmentation and market share findings to guide budget allocation
+                  </li>
+                </ul>
+                <button type="button" class="expand-btn" aria-expanded="false">Show more</button>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="experience-when">
+                <p>Aug 2023 – Present</p>
+                <p>Santa Clara, CA</p>
+              </div>
+              <div class="experience-body">
+                <h3>Founder &amp; Barber</h3>
+                <p class="experience-org">Lukiekutz</p>
+                <ul class="experience-bullets">
+                  <li>
+                    Built and operated a service business, serving 100+ customers and growing
+                    repeat and referral-driven demand
+                  </li>
+                  <li>
+                    Developed short-form content generating 30K+ views, using audience
+                    engagement metrics to refine future content
+                  </li>
+                  <li class="experience-more" hidden>
+                    Managed the end-to-end customer experience, including marketing, outreach,
+                    acquisition, scheduling, and retention
+                  </li>
+                </ul>
+                <button type="button" class="expand-btn" aria-expanded="false">Show more</button>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="experience-when">
+                <p>Jul 2023 – Aug 2024</p>
+                <p>Santa Clara, CA</p>
+              </div>
+              <div class="experience-body">
+                <h3>Crew Member</h3>
+                <p class="experience-org">Chicken Meets Rice</p>
+                <ul class="experience-bullets">
+                  <li>
+                    Prepared 200+ consistent, high-quality dishes per shift, maintaining
+                    quality standards during peak hours
+                  </li>
+                  <li>
+                    Improved service speed during peak hours by streamlining order preparation
+                    and communication with kitchen staff
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer home-footer">
+        <p>© 2026 LUKAS TIEN</p>
+        <p class="footer-note">Built with curiosity.</p>
+      </footer>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
